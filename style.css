@@ -1,0 +1,114 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: radial-gradient(circle at center, #1e1e3f, #0d0d1f);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 20px;
+}
+
+.topo {
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+
+.topo h1 {
+    font-size: clamp(24px, 5vw, 36px);
+    font-weight: 800;
+    margin: 0;
+    background: linear-gradient(90deg, #3b82f6, #ef4444);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.topo p {
+    color: #9ca3af;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+.arena {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1000px;
+}
+
+.card {
+    width: 280px;
+    background: #16162d;
+    border-radius: 20px;
+    padding: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    transition: transform 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.img-container {
+    width: 100%;
+    height: 180px;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    background-color: #111;
+
+}
+
+.vs {
+    font-size: 40px;
+    font-weight: 900;
+    font-style: italic;
+    color: #555;
+    text-shadow: 0 0 10px rgba(255,255,255,0.1);
+    animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); opacity: 0.6; }
+    50% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); opacity: 0.6; }
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: none;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-azul { background: #3b82f6; color: white; }
+.btn-vermelho { background: #ef4444; color: white; }
+
+.btn-azul:hover { background: #2563eb; box-shadow: 0 0 15px #3b82f6; }
+.btn-vermelho:hover { background: #dc2626; box-shadow: 0 0 15px #ef4444; }
+
+.acertou { border: 2px solid #10b981; box-shadow: 0 0 20px #10b981; }
+.errou { border: 2px solid #ef4444; box-shadow: 0 0 20px #ef4444; }
+
+@media (max-width: 700px) {
+    .arena { flex-direction: column; }
+    .vs { margin: 10px 0; }
+}
+.img-container {
+    height: 220px;
+}

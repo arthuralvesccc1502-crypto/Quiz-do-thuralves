@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Sobre Mim</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="topo">
+        <h1 id="pergunta-num">Pergunta 1: Qual saga eu prefiro?</h1>
+        <p id="pergunta-desc">Escolha minha saga favorita</p>
+    </div>
+
+    <div class="arena">
+        <div class="card azul" id="card-1">
+            <div class="img-container">
+                <img id="opcao1-img" src="img/harry_potter.jpg" alt="Harry Potter">
+            </div>
+            <p id="opcao1-text">Harry Potter</p>
+            <button class="btn-azul" onclick="escolher(1)">Escolher</button>
+        </div>
+
+        <div class="vs">VS</div>
+
+        <div class="card vermelho" id="card-2">
+            <div class="img-container">
+                <img id="opcao2-img" src="img/saga_ucm.jpg" alt="UCM">
+            </div>
+            <p id="opcao2-text">UCM</p>
+            <button class="btn-vermelho" onclick="escolher(2)">Escolher</button>
+        </div>
+    </div>
+
+    <div id="resultado"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
